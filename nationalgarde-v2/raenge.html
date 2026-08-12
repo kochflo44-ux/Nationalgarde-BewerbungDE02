@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rangstruktur | Nationalgarde Bewerbung</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">National<span>garde</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Start</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="konzept.html">Konzept</a></li>
+                <li><a href="raenge.html" class="active">Ränge</a></li>
+            </ul>
+            <button class="nav-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Rangstruktur</h1>
+            <p>Klare Hierarchie der Nationalgarde – 20 Ränge von General bis Recruit</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <p class="ranks-intro">
+                Die Rangordnung der Nationalgarde ist klar und nachvollziehbar aufgebaut. 
+                Höhere Ränge tragen mehr Verantwortung und haben erweiterte Befugnisse. 
+                Aufstieg erfolgt durch Aktivität, Disziplin, RP-Qualität und Vertrauenswürdigkeit.
+            </p>
+
+            <!-- Führungsebene -->
+            <div class="rank-category">
+                <h3 class="rank-category-title">Führungsebene (Generalität & Stab)</h3>
+                <div class="ranks-grid">
+                    <div class="rank-card high">
+                        <span class="rank-num">20</span>
+                        <div>
+                            <h4>General</h4>
+                            <p>Oberbefehlshaber der gesamten Nationalgarde. Trägt die Gesamtverantwortung für Strategie, Außenvertretung, Disziplin und langfristige Entwicklung der Einheit. Letzte Entscheidungsinstanz.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card high">
+                        <span class="rank-num">19</span>
+                        <div>
+                            <h4>Vize General</h4>
+                            <p>Stellvertreter des Generals und rechte Hand. Übernimmt die Leitung bei Abwesenheit des Generals und unterstützt bei strategischen Entscheidungen sowie der Führung des Stabs.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card high">
+                        <span class="rank-num">18</span>
+                        <div>
+                            <h4>Chief of Staff</h4>
+                            <p>Leitet den Stab und koordiniert alle Abteilungen (Ausbildung, Rekrutierung, Operationen, Verwaltung). Sorgt für reibungslose interne Abläufe und Kommunikation.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card high">
+                        <span class="rank-num">17</span>
+                        <div>
+                            <h4>Colonel</h4>
+                            <p>Oberster operativer Offizier. Plant und führt größere Einsätze und Operationen. Berät die Führungsebene in taktischen Fragen und hat weitreichende Befehlsgewalt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Offiziere -->
+            <div class="rank-category">
+                <h3 class="rank-category-title">Offiziere</h3>
+                <div class="ranks-grid">
+                    <div class="rank-card mid">
+                        <span class="rank-num">16</span>
+                        <div>
+                            <h4>Lieutenant Colonel</h4>
+                            <p>Stellvertretender operativer Leiter. Unterstützt den Colonel bei Planung und Durchführung von Einsätzen und übernimmt eigenständig mittlere bis große Operationen.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">15</span>
+                        <div>
+                            <h4>Major</h4>
+                            <p>Führungsposition mit taktischer Verantwortung. Leitet größere Einheiten und ist Bindeglied zwischen Stab und den unteren Offizieren / Unteroffizieren.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">14</span>
+                        <div>
+                            <h4>Captain</h4>
+                            <p>Kompaniechef. Führt eigenständig eine größere Einheit im Einsatz und ist für Ausbildung, Disziplin und Einsatzbereitschaft seiner Leute verantwortlich.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">13</span>
+                        <div>
+                            <h4>First Lieutenant</h4>
+                            <p>Erfahrener Offizier. Unterstützt den Captain und kann selbstständig kleinere bis mittlere Einsätze leiten. Starke Führungs- und Ausbildungsrolle.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">12</span>
+                        <div>
+                            <h4>Second Lieutenant</h4>
+                            <p>Einstiegsrang der Offiziere. Lernt Führungsverantwortung und übernimmt erste eigenständige Aufgaben unter Aufsicht erfahrener Offiziere.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Senior NCOs -->
+            <div class="rank-category">
+                <h3 class="rank-category-title">Senior Unteroffiziere & Warrant Officers</h3>
+                <div class="ranks-grid">
+                    <div class="rank-card mid">
+                        <span class="rank-num">11</span>
+                        <div>
+                            <h4>Chief Warrant Officer</h4>
+                            <p>Hochspezialisierter Berater. Experte in bestimmten Bereichen (z. B. Taktik, Ausbildung, Logistik). Unterstützt die Offiziere mit tiefem Fachwissen.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">10</span>
+                        <div>
+                            <h4>Warrant Officer</h4>
+                            <p>Spezialist mit erweiterter Verantwortung. Brücke zwischen Offizieren und Unteroffizieren. Oft Ausbilder oder Fachkraft in einem bestimmten Gebiet.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">09</span>
+                        <div>
+                            <h4>Sergeant Major</h4>
+                            <p>Höchster reiner Unteroffiziersrang. Verantwortlich für Disziplin, Moral und Ausbildung der Mannschaften. Wichtiger Ansprechpartner für die Führung.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">08</span>
+                        <div>
+                            <h4>Master Sergeant</h4>
+                            <p>Erfahrener Unteroffizier mit Führungsaufgaben. Leitet größere Teams und unterstützt bei der Ausbildung und dem Einsatzgeschehen.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card mid">
+                        <span class="rank-num">07</span>
+                        <div>
+                            <h4>Sergeant First Class</h4>
+                            <p>Leitender Unteroffizier einer Einheit. Sorgt für Ordnung, Ausbildung und korrekte Ausführung von Befehlen im täglichen Dienst.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NCOs & Enlisted -->
+            <div class="rank-category">
+                <h3 class="rank-category-title">Unteroffiziere & Mannschaften</h3>
+                <div class="ranks-grid">
+                    <div class="rank-card">
+                        <span class="rank-num">06</span>
+                        <div>
+                            <h4>Staff Sergeant</h4>
+                            <p>Squad-Leader und Ausbilder. Führt ein Team von Soldaten und ist direkt für deren Leistung und Verhalten verantwortlich.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card">
+                        <span class="rank-num">05</span>
+                        <div>
+                            <h4>Sergeant</h4>
+                            <p>Erfahrener Teamführer. Leitet kleinere Gruppen und unterstützt den Staff Sergeant bei Ausbildung und Einsätzen.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card">
+                        <span class="rank-num">04</span>
+                        <div>
+                            <h4>Corporal</h4>
+                            <p>Erster Führungsrang. Übernimmt Verantwortung für kleine Teams und lernt, Befehle weiterzugeben und durchzusetzen.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card">
+                        <span class="rank-num">03</span>
+                        <div>
+                            <h4>Specialist</h4>
+                            <p>Ausgebildeter Spezialist. Hat erweiterte Aufgaben und Kenntnisse in einem bestimmten Bereich, ohne noch Führungsverantwortung zu tragen.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card">
+                        <span class="rank-num">02</span>
+                        <div>
+                            <h4>Private First Class</h4>
+                            <p>Erfahrenes Mannschaftsmitglied. Kennt die Abläufe und kann zuverlässig Aufgaben übernehmen. Nächster Schritt vor dem Specialist.</p>
+                        </div>
+                    </div>
+                    <div class="rank-card">
+                        <span class="rank-num">01</span>
+                        <div>
+                            <h4>Private / Recruit</h4>
+                            <p>Einstiegsrang. Befindet sich in der Grundausbildung oder Probezeit. Lernt die Regeln, Strukturen und das Roleplay der Nationalgarde.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align:center; color:var(--text-muted); margin-top:30px; font-size:0.95rem;">
+                Aufstieg erfolgt durch Aktivität, Disziplin, gutes RP und Vertrauenswürdigkeit.<br>
+                Degradierungen sind bei Fehlverhalten möglich.
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Bewerbung von <strong>Sami Solis</strong> (Florian) – Nationalgarde General</p>
+            <p class="small">Discord: thino1_</p>
+            <div class="footer-links">
+                <a href="index.html">Start</a>
+                <a href="profil.html">Profil</a>
+                <a href="konzept.html">Konzept</a>
+                <a href="raenge.html">Ränge</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
